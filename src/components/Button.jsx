@@ -1,3 +1,7 @@
-// Start coding here
+function Button({ label, css }) {
+	return (
+		<button style={css}>{label}</button>
+	);
+}
 
-function Button() {}
+export default Button;
